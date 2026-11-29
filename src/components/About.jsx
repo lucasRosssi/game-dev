@@ -46,7 +46,7 @@ const About = () => {
         variants={fadeIn('', '', 0.1, 1)}
         className="mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]"
       >
-        I've always loved games, and even more, what's going on behind the scenes: why a hit feels heavy, how an enemy decides what to do next, what makes a reward worth chasing. That curiosity is what moved me from software engineering into game development, and it's why I gravitate to gameplay systems, the code that decides how a game actually feels to play.<br/><br/>
+        I've always loved games, and even more, what's going on behind the scenes: why a hit feels heavy, how an enemy decides what to do next, what makes a reward worth chasing. That curiosity is what moved me into game development, and it's why I gravitate to gameplay systems, the code that decides how a game actually feels to play.<br/><br/>
 
         I also always had fun breaking games: finding the bug, the wall I could clip through or the ability combo nobody planned for, and then trying to work out why it happened. These days I'm on the other side, tracking those bugs down before players find them.<br/><br/>
 

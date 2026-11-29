@@ -104,8 +104,7 @@ const Contact = () => {
       <motion.div variants={slideIn("left", "tween", 0.2, 1)} className="w-full max-w-3xl bg-black-100 p-8 rounded-2xl">
         <p className={styles.sectionSubText}>Join the Party</p>
         <h3 className={styles.sectionHeadText}>Contact</h3>
-        <p className="mt-4 text-secondary">Open to Gameplay Programmer and Gameplay Engineer roles (remote).</p>
-        <a href={`mailto:${contactEmail}`} className="mt-2 inline-block text-white underline">{contactEmail}</a>
+        <a href={`mailto:${contactEmail}`} className="mt-4 inline-block text-white underline">{contactEmail}</a>
 
         <form ref={formRef} onSubmit={handleSubmit} className="mt-12 flex flex-col gap-8">
           <InputField
