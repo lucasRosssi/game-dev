@@ -7,6 +7,8 @@ import {
   resume,
   kalyskah,
 } from "../assets";
+import { GiMagicSwirl } from "react-icons/gi";
+import { FaNetworkWired, FaSitemap, FaVial } from "react-icons/fa";
 
 export const navLinks = [
   {
@@ -43,8 +45,12 @@ export const socialMediaLinks = [
 ];
 
 export const services = [
-  { title: "Unreal Engine", icon: ue, bg: true },
-  { title: "C++", icon: cpp },
+  { title: "Unreal Engine 5", logo: ue, bg: true },
+  { title: "C++", logo: cpp },
+  { title: "Gameplay Ability System", icon: GiMagicSwirl },
+  { title: "Multiplayer", icon: FaNetworkWired },
+  { title: "Behavior Trees", icon: FaSitemap },
+  { title: "Automation Testing", icon: FaVial },
 ];
 
 export const projects = [

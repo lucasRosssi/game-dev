@@ -6,7 +6,7 @@ import { SectionWrapper } from '../hoc';
 import { styles } from '../styles';
 import { fadeIn, textVariant } from '../utils/motion';
 
-const ServiceCard = ({ index, title, icon, bg }) => (
+const ServiceCard = ({ index, title, logo, icon: Icon, bg }) => (
   <Tilt className="xs:w-[250px] w-full">
     <motion.div
       variants={fadeIn('right', 'spring', index * 0.5, 0.75)}
@@ -20,13 +20,13 @@ const ServiceCard = ({ index, title, icon, bg }) => (
         }}
         className="bg-tertiary rounded-[20px] py-5 px-12 min-h-[280px] flex justify-evenly items-center flex-col"
       >
-        {bg ? (
+        {logo && bg && (
           <div className="bg-white rounded-full h-16 w-16 border-2 border-white flex items-center justify-center">
-            <img src={icon} alt="web-development" className="w-16 h-16 object-contain" loading="lazy" />
+            <img src={logo} alt={title} className="w-16 h-16 object-contain" loading="lazy" />
           </div>
-        ) : (
-          <img src={icon} alt="web-development" className="w-16 h-16 object-contain" loading="lazy" />
         )}
+        {logo && !bg && <img src={logo} alt={title} className="w-16 h-16 object-contain" loading="lazy" />}
+        {!logo && <Icon aria-hidden="true" className="w-16 h-16 text-white" />}
 
         <h3 className="text-white text-[20px] font-bold text-center">{title}</h3>
       </div>
@@ -38,19 +38,21 @@ const About = () => {
   return (
     <>
       <motion.div variants={textVariant()}>
-        <p className={styles.sectionSubText}>Character</p>
-        <h2 className={styles.sectionHeadText}>Backstory</h2>
+        <p className={styles.sectionSubText}>Backstory</p>
+        <h2 className={styles.sectionHeadText}>About Me</h2>
       </motion.div>
 
       <motion.p
         variants={fadeIn('', '', 0.1, 1)}
         className="mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]"
       >
-        I'm a passionate game developer who thrives at the intersection of creativity and technical problem-solving. My focus is on crafting engaging gameplay systems built on scalable, modular and robust architecture.<br/><br/>
+        I've always loved games, and even more, what's going on behind the scenes: why a hit feels heavy, how an enemy decides what to do next, what makes a reward worth chasing. That curiosity is what moved me from software engineering into game development, and it's why I gravitate to gameplay systems, the code that decides how a game actually feels to play.<br/><br/>
 
-        Over the years, I've worked both independently and alongside designers and QA teams to bring products to life. From combat systems using Unreal Engine’s Gameplay Ability System to dynamic UI and animation integration, I aim to build experiences that feel responsive and polished.<br/><br/>
+        I also always had fun breaking games: finding the bug, the wall I could clip through or the ability combo nobody planned for, and then trying to work out why it happened. These days I'm on the other side, tracking those bugs down before players find them.<br/><br/>
 
-        I constantly seek to improve, staying current through courses, R&D and experimentation. Whether it’s learning a new system, refining an existing mechanic, or collaborating across disciplines, I bring a proactive mindset and a commitment to quality in everything I do.
+        Circle of the Elements started from a practical idea. Roguelikes are a genre I love, and their tight gameplay loop is something one developer can build and close without a whole studio behind them. The project has grown a lot since that first loop.<br/><br/>
+
+        The games I'd love to help build are the ones I keep coming back to as a player: RPGs, roguelikes, looter and hero shooters, co-op games, soulslikes (a more recent favorite), and open worlds that reward exploration with side quests worth doing, instead of a map full of chores.
       </motion.p>
 
       <div className="mt-20 flex flex-wrap gap-10">
