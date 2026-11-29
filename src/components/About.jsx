@@ -6,7 +6,7 @@ import { SectionWrapper } from '../hoc';
 import { styles } from '../styles';
 import { fadeIn, textVariant } from '../utils/motion';
 
-const ServiceCard = ({ index, title, logo, icon: Icon, bg }) => (
+const ServiceCard = ({ index, title, logo, icon: Icon, logoOnWhite }) => (
   <Tilt className="xs:w-[250px] w-full">
     <motion.div
       variants={fadeIn('right', 'spring', index * 0.5, 0.75)}
@@ -20,12 +20,12 @@ const ServiceCard = ({ index, title, logo, icon: Icon, bg }) => (
         }}
         className="bg-tertiary rounded-[20px] py-5 px-12 min-h-[280px] flex justify-evenly items-center flex-col"
       >
-        {logo && bg && (
+        {logo && logoOnWhite && (
           <div className="bg-white rounded-full h-16 w-16 border-2 border-white flex items-center justify-center">
             <img src={logo} alt={title} className="w-16 h-16 object-contain" loading="lazy" />
           </div>
         )}
-        {logo && !bg && <img src={logo} alt={title} className="w-16 h-16 object-contain" loading="lazy" />}
+        {logo && !logoOnWhite && <img src={logo} alt={title} className="w-16 h-16 object-contain" loading="lazy" />}
         {!logo && <Icon aria-hidden="true" className="w-16 h-16 text-white" />}
 
         <h3 className="text-white text-[20px] font-bold text-center">{title}</h3>

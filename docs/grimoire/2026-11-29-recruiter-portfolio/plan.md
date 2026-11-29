@@ -129,13 +129,13 @@
   ```jsx
   /** A link styled as a button. An href starting with "#" scrolls in place; any other href opens in a new tab. */
   const LinkButton = ({ href, label }) => {
-    const isAnchor = href.startsWith("#");
+    const isInPageLink = href.startsWith("#");
 
     return (
       <a
         href={href}
-        target={isAnchor ? undefined : "_blank"}
-        rel={isAnchor ? undefined : "noopener noreferrer"}
+        target={isInPageLink ? undefined : "_blank"}
+        rel={isInPageLink ? undefined : "noopener noreferrer"}
         className="inline-block bg-tertiary py-3 px-8 rounded-xl text-white font-bold shadow-md shadow-primary hover:bg-[#915EFF] transition-colors"
       >
         {label}
@@ -288,13 +288,13 @@
 **Files:** Modify `src/components/About.jsx`, `src/constants/index.js` (`services`).
 **Depends on:** 5
 **Size:** normal
-**Interfaces:** Produces: service shape `{ title, logo?, icon?, bg? }`. `logo` is an image src, `icon` a react-icons component, and `bg` keeps the white circle behind the UE logo.
+**Interfaces:** Produces: service shape `{ title, logo?, icon?, logoOnWhite? }`. `logo` is an image src, `icon` a react-icons component, and `logoOnWhite` keeps the white circle behind the UE logo.
 **Reuses:** Extends `ServiceCard` in `src/components/About.jsx`. Reuses `GiMagicSwirl` (`react-icons/gi`) and `FaNetworkWired`, `FaSitemap`, `FaVial` (`react-icons/fa`).
 
 - [x] Step 1: In `src/constants/index.js`, import `{ GiMagicSwirl } from "react-icons/gi"` and `{ FaNetworkWired, FaSitemap, FaVial } from "react-icons/fa"`. Replace `services` with:
   ```js
   export const services = [
-    { title: "Unreal Engine 5", logo: ue, bg: true },
+    { title: "Unreal Engine 5", logo: ue, logoOnWhite: true },
     { title: "C++", logo: cpp },
     { title: "Gameplay Ability System", icon: GiMagicSwirl },
     { title: "Multiplayer", icon: FaNetworkWired },
@@ -302,7 +302,7 @@
     { title: "Automation Testing", icon: FaVial },
   ];
   ```
-- [x] Step 2: In `About.jsx`, change `ServiceCard` to take `{ index, title, logo, icon: Icon, bg }`. Render `logo` as `<img src={logo} alt={title} …>` in the existing image markup (white circle when `bg`). Otherwise render `<Icon aria-hidden="true" className="w-16 h-16 text-white" />`.
+- [x] Step 2: In `About.jsx`, change `ServiceCard` to take `{ index, title, logo, icon: Icon, logoOnWhite }`. Render `logo` as `<img src={logo} alt={title} …>` in the existing image markup (white circle when `logoOnWhite`). Otherwise render `<Icon aria-hidden="true" className="w-16 h-16 text-white" />`.
 - [x] Step 3: Replace the heading pair with `Backstory` (sectionSubText) and `About Me` (sectionHeadText).
 - [x] Step 4: Replace the paragraph body with the spec's four About paragraphs verbatim, separated by `<br/><br/>` as today.
 - [x] Step 5: Verify: `yarn build`  Expected: `✓ built in`.
@@ -383,11 +383,11 @@
 **Interfaces:** none
 **Reuses:** the headless Chrome screenshot approach from 2026-11-28
 
-- [ ] Step 1: `yarn build`, then `yarn preview --port 4173 --strictPort` in the background.
-- [ ] Step 2: Headless Chrome screenshots of `http://localhost:4173/game-dev/` at 360×800 (tall window for the full page) and 1440×900, plus 1440 full-height. Check: the hero background is visible, all sections render, no stars, Perks or typewriter, the email is visible, tag pills and buttons are readable at 360px, and nothing overflows horizontally.
-- [ ] Step 3: `curl -s -o /dev/null -w "%{http_code} %{content_type}" http://localhost:4173/game-dev/Resume.pdf`  Expected: `200 application/pdf`. Confirm the built JS contains `/game-dev/Resume.pdf`.
-- [ ] Step 4: Confirm that `dist/assets/circle-of-the-elements-*.mp4` is under 3 MB, and that the built JS has no `window.open`.
-- [ ] Step 5: Stop the preview server. If a check failed, fix it, re-run the failing check, and commit the fix with a message shown first. Log the fix as a deviation.
+- [x] Step 1: `yarn build`, then `yarn preview --port 4173 --strictPort` in the background.
+- [x] Step 2: Headless Chrome screenshots of `http://localhost:4173/game-dev/` at 360×800 (tall window for the full page) and 1440×900, plus 1440 full-height. Check: the hero background is visible, all sections render, no stars, Perks or typewriter, the email is visible, tag pills and buttons are readable at 360px, and nothing overflows horizontally.
+- [x] Step 3: `curl -s -o /dev/null -w "%{http_code} %{content_type}" http://localhost:4173/game-dev/Resume.pdf`  Expected: `200 application/pdf`. Confirm the built JS contains `/game-dev/Resume.pdf`.
+- [x] Step 4: Confirm that `dist/assets/circle-of-the-elements-*.mp4` is under 3 MB, and that the built JS has no `window.open`.
+- [x] Step 5: Stop the preview server. If a check failed, fix it, re-run the failing check, and commit the fix with a message shown first. Log the fix as a deviation.
 
 ---
 

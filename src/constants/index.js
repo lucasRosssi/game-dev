@@ -48,7 +48,7 @@ export const socialMediaLinks = [
 ];
 
 export const services = [
-  { title: "Unreal Engine 5", logo: ue, bg: true },
+  { title: "Unreal Engine 5", logo: ue, logoOnWhite: true },
   { title: "C++", logo: cpp },
   { title: "Gameplay Ability System", icon: GiMagicSwirl },
   { title: "Multiplayer", icon: FaNetworkWired },
