@@ -8,7 +8,8 @@ import {
   kalyskah,
 } from "../assets";
 import { GiMagicSwirl } from "react-icons/gi";
-import { FaNetworkWired, FaSitemap, FaVial } from "react-icons/fa";
+import { FaGamepad, FaNetworkWired, FaRobot, FaVial } from "react-icons/fa";
+import { BsWindowStack } from "react-icons/bs";
 
 /** The resume on Google Drive, opened by the hero's Resume button and the navbar's Resume icon. */
 export const resumeUrl = "https://drive.google.com/file/d/19qVjtVNzd4MyF4X4TmWjJMCQ-CyZCZof/view?usp=sharing";
@@ -48,11 +49,13 @@ export const socialMediaLinks = [
 ];
 
 export const services = [
-  { title: "Unreal Engine 5", logo: ue, logoOnWhite: true },
+  { title: "Unreal Engine", logo: ue, logoOnWhite: true },
   { title: "C++", logo: cpp },
   { title: "Gameplay Ability System", icon: GiMagicSwirl },
   { title: "Multiplayer", icon: FaNetworkWired },
-  { title: "Behavior Trees", icon: FaSitemap },
+  { title: "AI", icon: FaRobot },
+  { title: "UI", icon: BsWindowStack },
+  { title: "Input", icon: FaGamepad },
   { title: "Automation Testing", icon: FaVial },
 ];
 

@@ -22,7 +22,7 @@ const Hero = () => {
             </div>
             <div className="flex flex-wrap gap-x-2">
               <dt className="pixel-text text-[#915EFF]">Skills:</dt>
-              <dd>Unreal Engine · C++ · Blueprints · Gameplay Ability System (GAS) · Multiplayer · AI · UI</dd>
+              <dd>Unreal Engine · C++ · Blueprints · Gameplay Ability System (GAS) · Multiplayer · AI · UI · Input · Automation Testing</dd>
             </div>
           </dl>
           <div className="mt-8 flex flex-wrap gap-3">
