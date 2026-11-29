@@ -10,25 +10,28 @@ import {
 import { GiMagicSwirl } from "react-icons/gi";
 import { FaNetworkWired, FaSitemap, FaVial } from "react-icons/fa";
 
+/** The resume PDF in public/, under the GitHub Pages base path. */
+export const resumeUrl = `${import.meta.env.BASE_URL.replace(/\/$/, "")}/Resume.pdf`;
+
 export const navLinks = [
   {
     id: "projects",
-    title: "Quest Log",
+    title: "Projects",
   },
   {
     id: "about",
-    title: "Backstory",
+    title: "About",
   },
   {
     id: "contact",
-    title: "Team Up",
+    title: "Contact",
   },
 ];
 
 export const socialMediaLinks = [
   {
     icon: resume,
-    link: 'https://drive.google.com/file/d/19qVjtVNzd4MyF4X4TmWjJMCQ-CyZCZof/view?usp=sharing',
+    link: resumeUrl,
     title: 'Resume',
   },
   {

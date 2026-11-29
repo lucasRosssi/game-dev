@@ -36,17 +36,16 @@ const Navbar = () => {
       </ul>
       <ul className={`list-none flex flex-row gap-3`}>
         {socialMediaLinks.map(social => (
-          <li
-            key={social.title}
-            className="cursor-pointer"
-            onClick={() => {
-              window.open(social.link, "_blank");
-            }}
-            title={social.title}
-          >
-            <div style={social.bg ? { backgroundColor: social.bg, borderRadius: 999 } : undefined}>
-              <img src={social.icon} width={32} height={32} />
-            </div>
+          <li key={social.title} title={social.title}>
+            <a
+              href={social.link}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block"
+              style={social.bg ? { backgroundColor: social.bg, borderRadius: 999 } : undefined}
+            >
+              <img src={social.icon} alt={social.title} width={32} height={32} />
+            </a>
           </li>
         ))}
       </ul>

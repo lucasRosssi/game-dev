@@ -7,6 +7,9 @@ import { SectionWrapper } from "../hoc";
 import { slideIn } from "../utils/motion";
 import "../index.css";
 
+/** The address shown in Contact and the recipient of the contact form. */
+const contactEmail = "lucasrm.dev@gmail.com";
+
 const InputField = ({ label, value, onChange, placeholder, name, type }) => (
   <label className="flex flex-col">
     <span className="text-white font-medium mb-4">{label}</span>
@@ -72,7 +75,7 @@ const Contact = () => {
           from_name: form.name,
           to_name: "Lucas Rossi",
           from_email: form.email,
-          to_email: "lucasrm.dev@gmail.com",
+          to_email: contactEmail,
           message: form.message,
         },
         "p-gXzzyvEhPaJ0XA-"
@@ -100,7 +103,9 @@ const Contact = () => {
     <div className="xl:mt-12 flex justify-center overflow-hidden">
       <motion.div variants={slideIn("left", "tween", 0.2, 1)} className="w-full max-w-3xl bg-black-100 p-8 rounded-2xl">
         <p className={styles.sectionSubText}>Join the Party</p>
-        <h3 className={styles.sectionHeadText}>PM Me</h3>
+        <h3 className={styles.sectionHeadText}>Contact</h3>
+        <p className="mt-4 text-secondary">Open to Gameplay Programmer and Gameplay Engineer roles (remote).</p>
+        <a href={`mailto:${contactEmail}`} className="mt-2 inline-block text-white underline">{contactEmail}</a>
 
         <form ref={formRef} onSubmit={handleSubmit} className="mt-12 flex flex-col gap-8">
           <InputField
