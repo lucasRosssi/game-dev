@@ -47,10 +47,6 @@ export const services = [
   { title: "C++", icon: cpp },
 ];
 
-export const experiences = [];
-
-export const technologies = [];
-
 export const projects = [
   {
     name: "Circle of the Elements",
