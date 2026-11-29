@@ -54,46 +54,47 @@ export const technologies = [];
 export const projects = [
   {
     name: "Circle of the Elements",
-    role: "Game Developer | Game Designer",
-    team: "Solo",
-    description:
-      `Top-down roguelike where you play as a druid that fights goblins to free the elemental spirits they imprisioned in jewels. The freed spirits join the druid by providing new elemental powers.
-      
-      The project emphasized modular gameplay systems, and the ability to evolve mechanics based on balance feedback and design changes. My work on the project focused on designing, building and maintaining core gameplay systems, including abilities, AI behavior, and UI.
-
-      Throughout development, gameplay systems were maintained and evolved over multiple iterations, responding to balance changes, design feedback, and technical constraints, by revisiting and adjusting existing systems after playtesting, refactoring gameplay code to improve maintainability as scope increased and adapting system behavior to new design requirements without breaking existing mechanics. This iterative process helped keep the codebase stable while allowing the game to evolve organically.`,
+    role: "Solo · Game Programmer & Designer · Unreal Engine 5 (C++ / Blueprints) · Aug 2025 – Present",
+    summary: "Top-down roguelike where a druid fights goblins to free imprisoned elemental spirits, which join the druid as new elemental powers.",
+    contributions: [
+      "Designed a GAS ability modifier engine where 50+ rune Data Assets modify 59 Gameplay Tag-keyed stats.",
+      "Implemented 15+ elemental status effects as Gameplay Effects, with Behavior Tree AI for 7 enemy types.",
+      "Wrote 170+ C++ automation tests covering combat, encounter generation, perks, shop and save data.",
+      "Developed UMG rune loadout, shop and reward screens with drag and drop and full gamepad navigation.",
+      "Implemented object pooling for projectiles to remove per-shot spawn and destroy cost in projectile-heavy fights.",
+    ],
     tags: [
-      { name: "UnrealEngine", color: "blue-text-gradient" },
+      { name: "Unreal Engine", color: "blue-text-gradient" },
       { name: "C++", color: "green-text-gradient" },
-      { name: "blueprints", color: "pink-text-gradient" },
+      { name: "Blueprints", color: "pink-text-gradient" },
       { name: "GAS", color: "orange-text-gradient" },
-      { name: "AI", color: "blue-text-gradient" },
-      { name: "UI", color: "green-text-gradient" },
-      { name: "animation", color: "pink-text-gradient" },
+      { name: "Game AI", color: "blue-text-gradient" },
+      { name: "UMG", color: "green-text-gradient" },
+      { name: "Automation Testing", color: "pink-text-gradient" },
     ],
     video: circleOfTheElements,
+    mediaAlt: "Circle of the Elements gameplay footage",
+    links: [],
   },
   {
     name: "Kalyskah",
-    role: "Game Developer",
-    team: "Multidisciplinary team",
-    description: `
-      Dark fantasy action RPG where you play as the ancient vampire queen. Players can engage in real-time combat and explore a rich world filled with quests and moral choices.
-
-      I joined the project to work on core gameplay systems within an existing codebase, collaborating closely with designers and other developers to evolve gameplay features while maintaining system stability.
-
-      My responsibilities span player-facing systems such as input, UI and game settings, as well as deeper gameplay work, like reworking a legacy combat system and implementing the migration to Unreal Engine’s Gameplay Ability System (GAS), aimed at improving scalability, maintainability and the overall combat feel.
-    `,
-    image: kalyskah,
+    role: "Freelance Game Developer · Multidisciplinary team · Unreal Engine 5 · Oct 2025 – Sep 2026",
+    summary: "Dark fantasy action RPG where you play as an ancient vampire queen, with real-time combat and a world of quests and moral choices.",
+    contributions: [
+      "Led the migration of a legacy combat system to Unreal Engine's Gameplay Ability System (GAS).",
+      "Rebuilt input on Enhanced Input with full rebinding and keyboard/mouse and gamepad support.",
+      "Built modular UI for settings, HUD and gameplay feedback.",
+    ],
     tags: [
-      { name: "UnrealEngine", color: "blue-text-gradient" },
+      { name: "Unreal Engine", color: "blue-text-gradient" },
       { name: "C++", color: "green-text-gradient" },
-      { name: "blueprints", color: "pink-text-gradient" },
+      { name: "Blueprints", color: "pink-text-gradient" },
       { name: "GAS", color: "orange-text-gradient" },
       { name: "UI", color: "blue-text-gradient" },
-      { name: "settings", color: "green-text-gradient" },
-      { name: "input", color: "pink-text-gradient" },
+      { name: "Input", color: "green-text-gradient" },
     ],
-    source_code_link: "https://www.kalyskah.com/",
+    image: kalyskah,
+    mediaAlt: "Kalyskah emblem: a white bat-winged crest on black",
+    links: [{ label: "Visit game", url: "https://www.kalyskah.com/" }],
   },
 ];
