@@ -1,6 +1,6 @@
 import React from 'react';
 import { BrowserRouter } from 'react-router-dom';
-import { About, Contact, Experience, Hero, Navbar, Tech, Projects } from './components';
+import { About, Contact, Experience, Hero, Navbar, Projects } from './components';
 
 const App = () => {
   return (
