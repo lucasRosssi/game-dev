@@ -10,8 +10,8 @@ import {
 import { GiMagicSwirl } from "react-icons/gi";
 import { FaNetworkWired, FaSitemap, FaVial } from "react-icons/fa";
 
-/** The resume PDF in public/, under the GitHub Pages base path. */
-export const resumeUrl = `${import.meta.env.BASE_URL.replace(/\/$/, "")}/Resume.pdf`;
+/** The resume on Google Drive, opened by the hero's Resume button and the navbar's Resume icon. */
+export const resumeUrl = "https://drive.google.com/file/d/19qVjtVNzd4MyF4X4TmWjJMCQ-CyZCZof/view?usp=sharing";
 
 export const navLinks = [
   {
@@ -73,7 +73,7 @@ export const projects = [
       { name: "C++", color: "green-text-gradient" },
       { name: "Blueprints", color: "pink-text-gradient" },
       { name: "GAS", color: "orange-text-gradient" },
-      { name: "Game AI", color: "blue-text-gradient" },
+      { name: "AI", color: "blue-text-gradient" },
       { name: "UMG", color: "green-text-gradient" },
       { name: "Automation Testing", color: "pink-text-gradient" },
     ],

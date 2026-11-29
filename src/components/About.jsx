@@ -50,9 +50,7 @@ const About = () => {
 
         I also always had fun breaking games: finding the bug, the wall I could clip through or the ability combo nobody planned for, and then trying to work out why it happened. These days I'm on the other side, tracking those bugs down before players find them.<br/><br/>
 
-        Circle of the Elements started from a practical idea. Roguelikes are a genre I love, and their tight gameplay loop is something one developer can build and close without a whole studio behind them. The project has grown a lot since that first loop.<br/><br/>
-
-        The games I'd love to help build are the ones I keep coming back to as a player: RPGs, roguelikes, looter and hero shooters, co-op games, soulslikes (a more recent favorite), and open worlds that reward exploration with side quests worth doing, instead of a map full of chores.
+        The games I'd love to help build are the ones I keep coming back to as a player: RPGs, roguelikes, looter and hero shooters, co-op games, soulslikes, and open worlds that reward exploration.
       </motion.p>
 
       <div className="mt-20 flex flex-wrap gap-10">
