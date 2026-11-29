@@ -55,15 +55,6 @@
   -webkit-text-fill-color: transparent;
 }
 
-p#attributes span:not(#stars) {
-  color: white;
-}
-
-p#attributes,
-p#attributes span#stars {
-  color: #915EFF;
-}
-
 .pink-text-gradient {
   background: linear-gradient(to top, #7703fc, #fc03cf);
   -webkit-background-clip: text;
@@ -122,14 +113,6 @@ p#attributes span#stars {
   text-indent: -9999em;
   animation: spin 1.1s infinite ease;
   transform: translateZ(0);
-}
-
-.stars-canvas-container {
-  width: 100%;
-  height: auto;
-  position: absolute;
-  inset: 0;
-  z-index: -1;
 }
 
 /* global.css */

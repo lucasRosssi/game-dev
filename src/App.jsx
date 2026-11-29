@@ -1,6 +1,6 @@
 import React from 'react';
 import { BrowserRouter } from 'react-router-dom';
-import { About, Contact, Experience, Hero, Navbar, StarsCanvas, Tech, Projects } from './components';
+import { About, Contact, Experience, Hero, Navbar, Tech, Projects } from './components';
 
 const App = () => {
   return (
@@ -17,10 +17,7 @@ const App = () => {
         </div>
         <Projects />
         <About />
-        <div className="relative z-0">
-          <Contact />
-          <StarsCanvas />
-        </div>
+        <Contact />
       </div>
     </BrowserRouter>
   );

@@ -10,8 +10,6 @@ import desktop2 from "./company/desktop2.png";
 // Import tech stack images
 import cpp from "./tech-stack/cpp.png";
 import ue from "./tech-stack/ue.png";
-import javascript from "./tech/javascript.png";
-import git from "./tech/git.png";
 
 // Import project media
 import circleOfTheElements from "./projects/circle-of-the-elements.mp4";
@@ -37,8 +35,6 @@ export {
   desktop2,
   cpp,
   ue,
-  javascript,
-  git,
   circleOfTheElements,
   kalyskah,
   linkedin,
